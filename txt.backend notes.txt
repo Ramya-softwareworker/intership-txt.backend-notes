@@ -1,0 +1,37 @@
+backend command install:
+npm init -y
+
+package.json:
+file:index.js =>1step
+'type': 'module'=>2step
+scripts:
+'start':'node index.js=>3step
+
+terminal:
+npm i express cors=>4step attomatic folder node_modules
+
+Files:
+file: .gitignore-node_modules - .env=>5step
+file: .env-portnumber =>6step
+folder: Routers=>7step
+folder: Controllers=>8step
+folder: Services=>9step
+folder: Repository=>10step
+folder:DBConnect - file:db_config.js=>11step
+folder:models - file:employee.model.js - file:products.model.js=> 12 step
+folder:Views=>13step
+folder: Middleware=>14step
+
+
+    <div className="d-flex justify-content- align-items-center bg-secondary vh-500">
+        <div className="bg-white p-3 rounded w-500"
+
+
+<div className="d-flex justify-content-center align-items-center bg-secondary vh-500">
+        <div className="bg-white p-3 rounded w-500 justify-content-center">
+
+
+
+
+
+
